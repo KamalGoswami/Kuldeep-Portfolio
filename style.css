@@ -1,0 +1,1903 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Ubuntu:wght@300;400;500;700&display=swap');
+
+
+
+:root {
+
+    --primary-color: #2196f3;
+
+    --primary-light: #64c7ff;
+
+    --secondary-color: #8ed8ff;
+
+    --accent-color: #ff7a59;
+
+    --background-color: #f3faff;
+
+    --paper-color: #ffffff;
+
+    --text-color: #17212b;
+
+    --muted-color: #607080;
+
+    --border-color: #d8edf8;
+
+    --shadow: 0 15px 40px rgba(33, 150, 243, 0.12);
+
+}
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    background-color: var(--background-color);
+
+    color: var(--text-color);
+
+    overflow-x: hidden;
+
+}
+
+
+
+a {
+
+    text-decoration: none;
+
+}
+
+
+section {
+
+    width: 100%;
+
+    position: relative;
+
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    color: var(--primary-color);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+}
+
+
+h2 span {
+
+    color: var(--primary-color);
+
+}
+
+
+/* HEADER */
+
+header {
+
+    width: 100%;
+
+    height: 75px;
+
+    padding: 0 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background-color: rgba(255, 255, 255, 0.92);
+
+    border-bottom: 1px solid var(--border-color);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+/* Logo */
+
+header h1 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+
+    color: var(--text-color);
+
+}
+
+
+header h1 span {
+
+    color: var(--primary-color);
+
+}
+
+
+/*  NAVIGATION  */
+
+nav ul {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+}
+
+
+nav ul li {
+
+    list-style: none;
+
+}
+
+
+nav ul li a {
+
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    position: relative;
+
+    transition: 0.3s ease;
+
+}
+
+
+/* Underline hover */
+
+nav ul li a::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+
+    height: 2px;
+
+    left: 50%;
+
+    bottom: -7px;
+
+    background-color: var(--primary-color);
+
+    transition: 0.3s ease;
+
+    transform: translateX(-50%);
+
+}
+
+
+nav ul li a:hover {
+
+    color: var(--primary-color);
+
+}
+
+
+nav ul li a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* PAPER TEXTURE */
+
+.hero,
+.about,
+.service,
+.contact {
+
+    background-color: var(--paper-color);
+
+    background-image:
+
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(33, 150, 243, 0.05) 0,
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(33, 150, 243, 0.04) 0,
+            transparent 25%
+        ),
+
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.8),
+            rgba(237, 248, 253, 0.8)
+        );
+
+}
+
+
+ /*  HERO  */
+
+.hero {
+
+    min-height: calc(100vh - 75px);
+
+    padding: 70px 10%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 80px;
+
+    overflow: hidden;
+
+}
+
+
+/* Folded paper corner */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    right: -40px;
+
+    bottom: -40px;
+
+    width: 150px;
+
+    height: 150px;
+
+    background: linear-gradient(
+        135deg,
+        transparent 50%,
+        #dceff8 50%
+    );
+
+    opacity: 0.7;
+
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+
+    width: 500px;
+
+    z-index: 2;
+
+}
+
+
+.hero-small-title {
+
+    color: var(--primary-color);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+}
+
+
+.hero-content h2 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 58px;
+
+    line-height: 1.15;
+
+    font-weight: 600;
+
+    margin: 12px 0 15px;
+
+}
+
+
+.hero-content p {
+
+    max-width: 470px;
+
+    color: var(--muted-color);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+
+}
+
+
+/*  HERO BUTTONS  */
+
+.hero-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: 0.3s ease;
+
+}
+
+
+.btn:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(33, 150, 243, 0.3);
+
+}
+
+
+.btn-outline {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 11px 24px;
+
+    border: 1px solid var(--primary-color);
+
+    border-radius: 8px;
+
+    color: var(--primary-color);
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: 0.3s ease;
+
+}
+
+
+.btn-outline:hover {
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    transform: translateY(-5px);
+
+}
+
+
+    /*   COMPUTER ILLUSTRATION     */
+
+.hero .user {
+
+    width: 450px;
+
+    height: 450px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+}
+
+
+.computer-illustration {
+
+    width: 390px;
+
+    height: 300px;
+
+    position: relative;
+
+    transition: 0.5s ease;
+
+}
+
+
+/* Screen */
+
+.computer-screen {
+
+    width: 360px;
+
+    height: 230px;
+
+    border: 10px solid #d7f2ff;
+
+    border-radius: 18px;
+
+    background: linear-gradient(
+        135deg,
+        #2196f3,
+        #69cef8
+    );
+
+    box-shadow:
+
+        0 20px 45px rgba(33, 150, 243, 0.25),
+
+        inset 0 0 0 2px rgba(255,255,255,0.3);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+/* Screen reflection */
+
+.computer-screen::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+
+    height: 350px;
+
+    background: rgba(255,255,255,0.1);
+
+    transform: rotate(30deg);
+
+    left: -80px;
+
+    top: -100px;
+
+}
+
+
+/* Code icon */
+
+.computer-screen > i {
+
+    position: absolute;
+
+    font-size: 65px;
+
+    color: white;
+
+    left: 50%;
+
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0.95;
+
+}
+
+
+/* Code lines */
+
+.code-line {
+
+    height: 5px;
+
+    border-radius: 10px;
+
+    background-color: rgba(255,255,255,0.4);
+
+    position: absolute;
+
+}
+
+
+.line-one {
+
+    width: 80px;
+
+    left: 30px;
+
+    top: 30px;
+
+}
+
+
+.line-two {
+
+    width: 120px;
+
+    left: 30px;
+
+    top: 45px;
+
+}
+
+
+.line-three {
+
+    width: 60px;
+
+    left: 30px;
+
+    bottom: 35px;
+
+}
+
+
+.line-four {
+
+    width: 100px;
+
+    left: 30px;
+
+    bottom: 20px;
+
+}
+
+
+/* Monitor stand */
+
+.computer-stand {
+
+    width: 60px;
+
+    height: 40px;
+
+    background-color: #c7e8f7;
+
+    margin: 0 auto;
+
+}
+
+
+/* Monitor base */
+
+.computer-base {
+
+    width: 140px;
+
+    height: 15px;
+
+    border-radius: 20px;
+
+    background-color: #b4ddec;
+
+    margin: 0 auto;
+
+}
+
+
+/* Illustration hover */
+
+.computer-illustration:hover {
+
+    transform: translateY(-12px) rotate(1deg);
+
+}
+
+
+    /* ABOUT */
+
+.about {
+
+    min-height: 600px;
+
+    padding: 100px 10%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.about-content {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 100px;
+
+}
+
+
+/* About illustration LEFT */
+
+.about .user {
+
+    width: 450px;
+
+    height: 400px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.about-illustration {
+
+    width: 300px;
+
+    height: 300px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #dff8ff,
+        #b9eaff
+    );
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow: var(--shadow);
+
+    transition: 0.4s ease;
+
+}
+
+
+.about-illustration:hover {
+
+    transform: rotate(-2deg) scale(1.03);
+
+}
+
+
+/* Main icon */
+
+.about-circle {
+
+    width: 150px;
+
+    height: 150px;
+
+    border-radius: 50%;
+
+    background-color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow: 0 15px 35px rgba(33, 150, 243, 0.15);
+
+}
+
+
+.about-circle i {
+
+    font-size: 65px;
+
+    color: var(--primary-color);
+
+}
+
+
+/* Floating icons */
+
+.floating-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 14px;
+
+    background-color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: var(--primary-color);
+
+    font-size: 22px;
+
+    position: absolute;
+
+    box-shadow: 0 10px 25px rgba(33,150,243,0.15);
+
+    transition: 0.3s ease;
+
+}
+
+
+.floating-icon:hover {
+
+    transform: scale(1.15) rotate(8deg);
+
+    color: var(--accent-color);
+
+}
+
+
+.icon-one {
+
+    top: 30px;
+
+    left: 30px;
+
+}
+
+
+.icon-two {
+
+    right: 25px;
+
+    top: 45px;
+
+}
+
+
+.icon-three {
+
+    bottom: 25px;
+
+    left: 45px;
+
+}
+
+
+/* About text */
+
+.about-text {
+
+    width: 500px;
+
+}
+
+
+.about-text h2 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 40px;
+
+    line-height: 1.25;
+
+    margin-bottom: 20px;
+
+}
+
+
+.about-text p {
+
+    color: var(--muted-color);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* Skills */
+
+.about-skills {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+}
+
+
+.about-skills span {
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    background-color: #e7f7ff;
+
+    color: var(--primary-color);
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    transition: 0.3s ease;
+
+}
+
+
+.about-skills span:hover {
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    transform: translateY(-3px);
+
+}
+
+
+    /* SERVICES */
+
+.service {
+
+    min-height: 700px;
+
+    padding: 100px 8%;
+
+}
+
+
+.service-container {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+}
+
+
+.service-heading {
+
+    text-align: center;
+
+    max-width: 600px;
+
+    margin: 0 auto 50px;
+
+}
+
+
+.service-heading h2 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-heading p {
+
+    color: var(--muted-color);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+/* Service grid */
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+/* Service card */
+
+.service-card {
+
+    padding: 30px;
+
+    background-color: rgba(255,255,255,0.8);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 18px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+
+}
+
+
+/* Top line */
+
+.service-card::before {
+
+    content: "";
+
+    width: 0;
+
+    height: 4px;
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    background-color: var(--primary-color);
+
+    transition: 0.4s ease;
+
+}
+
+
+.service-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: var(--shadow);
+
+    border-color: transparent;
+
+}
+
+
+.service-card:hover::before {
+
+    width: 100%;
+
+}
+
+
+/* Service icon */
+
+.service-icon {
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 15px;
+
+    background-color: #e3f6ff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--primary-color);
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+
+    transition: 0.4s ease;
+
+}
+
+
+.service-card:hover .service-icon {
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    transform: rotate(-8deg) scale(1.08);
+
+}
+
+
+.service-card h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.service-card p {
+
+    color: var(--muted-color);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+}
+
+
+.service-card a {
+
+    color: var(--primary-color);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.service-card a i {
+
+    margin-left: 5px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.service-card:hover a i {
+
+    transform: translateX(5px);
+
+}
+
+
+    /* CONTACT  */
+
+.contact {
+
+    min-height: 650px;
+
+    padding: 100px 10%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px;
+
+    align-items: center;
+
+}
+
+
+    /* CONTACT FORM LEFT */
+
+.contact-form {
+
+    width: 100%;
+
+    max-width: 500px;
+
+}
+
+
+.contact-form h2 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.contact-form > p {
+
+    color: var(--muted-color);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* Form */
+
+.contact-form form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+.contact-form input,
+.contact-form textarea {
+
+    width: 100%;
+
+    margin-bottom: 15px;
+
+    border: 2px solid var(--border-color);
+
+    outline: none;
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    padding: 14px 16px;
+
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.contact-form input {
+
+    height: 50px;
+
+}
+
+
+.contact-form textarea {
+
+    height: 130px;
+
+    resize: none;
+
+}
+
+
+/* Input hover */
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+
+    border-color: var(--secondary-color);
+
+}
+
+
+/* Input focus */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 4px rgba(33,150,243,0.08);
+
+    transform: translateX(3px);
+
+}
+
+
+/* Submit */
+
+.contact-form button {
+
+    width: 150px;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+
+.contact-form button i {
+
+    margin-left: 7px;
+
+}
+
+
+.contact-form button:hover {
+
+    background-color: var(--accent-color);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 20px rgba(255,122,89,0.25);
+
+}
+
+
+    /* CONTACT INFO RIGHT */
+
+.contact-info {
+
+    width: 100%;
+
+    max-width: 420px;
+
+}
+
+
+.contact-info h2 {
+
+    font-family: 'Ubuntu', sans-serif;
+
+    font-size: 35px;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* Contact item */
+
+.contact-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.contact-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background-color: #e3f6ff;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: var(--primary-color);
+
+    font-size: 18px;
+
+    transition: 0.3s ease;
+
+}
+
+
+.contact-item:hover .contact-icon {
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    transform: rotate(8deg);
+
+}
+
+
+.contact-item span {
+
+    display: block;
+
+    color: var(--muted-color);
+
+    font-size: 12px;
+
+    margin-bottom: 3px;
+
+}
+
+
+.contact-item p {
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+
+    /* SOCIAL MEDIA */
+
+.social-section {
+
+    margin-top: 35px;
+
+}
+
+
+.social-section h3 {
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.social-icons {
+
+    display: flex;
+
+    gap: 12px;
+
+}
+
+
+.social-icons a {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-color: white;
+
+    border: 1px solid var(--border-color);
+
+    color: var(--primary-color);
+
+    font-size: 17px;
+
+    transition: 0.4s ease;
+
+}
+
+
+/* Different social hover */
+
+.social-icons a:hover {
+
+    color: white;
+
+    background-color: var(--primary-color);
+
+    transform: translateY(-7px) rotate(8deg);
+
+    box-shadow: 0 10px 20px rgba(33,150,243,0.2);
+
+}
+
+
+    /* FOOTER */
+
+footer {
+
+    min-height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: #eaf7fd;
+
+    border-top: 1px solid var(--border-color);
+
+}
+
+
+footer p {
+
+    color: var(--muted-color);
+
+    font-size: 12px;
+
+}
+
+
+    /* TABLET */
+
+@media (max-width: 1000px) {
+
+    header {
+
+        padding: 0 5%;
+
+    }
+
+
+    .hero {
+
+        padding: 60px 6%;
+
+        gap: 40px;
+
+    }
+
+
+    .hero-content {
+
+        width: 50%;
+
+    }
+
+
+    .hero-content h2 {
+
+        font-size: 48px;
+
+    }
+
+
+    .hero .user {
+
+        width: 400px;
+
+    }
+
+
+    .computer-illustration {
+
+        transform: scale(0.85);
+
+    }
+
+
+    .about {
+
+        padding: 80px 6%;
+
+    }
+
+
+    .about-content {
+
+        gap: 50px;
+
+    }
+
+
+    .about .user {
+
+        width: 40%;
+
+    }
+
+
+    .about-text {
+
+        width: 55%;
+
+    }
+
+
+    .service {
+
+        padding: 80px 6%;
+
+    }
+
+
+    .service-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .contact {
+
+        padding: 80px 6%;
+
+        gap: 60px;
+
+    }
+
+}
+
+
+    /* MOBILE */
+
+@media (max-width: 700px) {
+
+    header {
+
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+
+    nav ul {
+
+        gap: 18px;
+
+    }
+
+
+    nav ul li a {
+
+        font-size: 12px;
+
+    }
+
+
+    /* Hero */
+
+    .hero {
+
+        min-height: auto;
+
+        padding: 70px 25px;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 50px;
+
+    }
+
+
+    .hero-content {
+
+        width: 100%;
+
+    }
+
+
+    .hero-content h2 {
+
+        font-size: 42px;
+
+    }
+
+
+    .hero-content p {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .hero .user {
+
+        width: 100%;
+
+        height: 330px;
+
+    }
+
+
+    .computer-illustration {
+
+        transform: scale(0.75);
+
+    }
+
+
+    /* About */
+
+    .about {
+
+        padding: 70px 25px;
+
+    }
+
+
+    .about-content {
+
+        flex-direction: column;
+
+        gap: 50px;
+
+        text-align: center;
+
+    }
+
+
+    .about .user {
+
+        width: 100%;
+
+        height: 330px;
+
+    }
+
+
+    .about-text {
+
+        width: 100%;
+
+    }
+
+
+    .about-text h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .about-skills {
+
+        justify-content: center;
+
+    }
+
+
+    /* Services */
+
+    .service {
+
+        padding: 70px 25px;
+
+    }
+
+
+    .service-heading h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .service-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    /* Contact */
+
+    .contact {
+
+        padding: 70px 25px;
+
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+
+    }
+
+
+    .contact-form,
+    .contact-info {
+
+        max-width: 100%;
+
+    }
+
+
+    .contact-form h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .contact-info h2 {
+
+        font-size: 30px;
+
+    }
+
+}
+
+#contact-status {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+    /* SMALL MOBILE */
+
+@media (max-width: 450px) {
+
+    header h1 {
+
+        font-size: 22px;
+
+    }
+
+
+    nav ul {
+
+        gap: 12px;
+
+    }
+
+
+    nav ul li a {
+
+        font-size: 11px;
+
+    }
+
+
+    .hero-content h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .hero-content p {
+
+        font-size: 13px;
+
+    }
+
+
+    .computer-illustration {
+
+        transform: scale(0.62);
+
+    }
+
+
+    .about-illustration {
+
+        transform: scale(0.85);
+
+    }
+
+
+    .about-text h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .service-heading h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .contact-form h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .contact-info h2 {
+
+        font-size: 27px;
+
+    }
+
+}
