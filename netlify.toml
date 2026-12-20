@@ -1,0 +1,5 @@
+# This is a plain static site (index.html, style.css, script.js) with no build step.
+# These settings override the stale Flutter build command in the project settings.
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "."
